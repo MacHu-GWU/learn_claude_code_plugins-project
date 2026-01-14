@@ -16,14 +16,15 @@
     ]
   },
   "enabledPlugins": {
-    "tell-me-a-joke@sanhe-claude-code-plugins": true
+    "tell-me-a-joke@sanhe-claude-code-plugins": true,
+    "claude-code-plugin-creator@sanhe-claude-code-plugins": true
   },
   "extraKnownMarketplaces": {
     "sanhe-claude-code-plugins": {
       "source": {
         "source": "git",
         "url": "https://github.com/MacHu-GWU/sanhe-claude-code-plugins.git",
-        "ref": "0.1.2"
+        "ref": "0.1.3"
       }
     }
   }
